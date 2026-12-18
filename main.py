@@ -1,9 +1,6 @@
 import os
 
-LINE = (
-    "Sorry, I did everything except attend: RSVP'd, "
-    "prepped my talking points, even ironed my shirt."
-)
+LINE = "I prepped so thoroughly for this meeting that actually attending felt like a spoiler."
 
 
 def check(line: str) -> None:
